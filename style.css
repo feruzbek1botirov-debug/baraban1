@@ -1,0 +1,10 @@
+.box img:hover{
+    transition: all 7s;
+    transform: rotate(3600deg);
+}
+
+.box1{
+    transition: all 4s;
+}
+.box1:hover{ transform: rotateZ(390deg) rotateX(350deg)
+}
